@@ -1,11 +1,7 @@
-### 1. La aplicación en un frase
+¡Te damos la bienvenida a la Wiki de la bolsa de trabajo del CIFP Virgen de Gracia!
 
-Esta aplicación sirve para gestionar una bolsa de empleo de alumnos del CIFP Virgen de Gracia, facilitando su puesta en contacto con las posibles empresas demandantes de empleo.
+La bolsa de trabajo permite a las empresas interesadas en contratar antiguos alumnos crear y publicar ofertas de trabajo y a los alumnos revisar las ofertas existentes y poder apuntarse a ellas.
 
-### 2. Quiénes somos
+Ha sido desarrollada por el grupo de 2º de Desarrollo de Aplicaciones Web del [CIFP Virgen de Gracia](https://cifpvirgendegracia.com/).
 
-Somos la clase de 2º de Desarrollo de Aplicaciones Web del Centro Integrado de Formación Profesional Virgen de Gracia, en Puertollano (Ciudad Real).
-
-Hemos realizado esta aplicación web como parte de nuestro módulo final de Proyecto de desarrollo de aplicaciones web, en el cual hemos trabajado todos juntos siguiendo una metodología de trabajo ágil llamada Scrum.
-
-### 3. Vídeo promocional
+Podrás encontrar toda la información sobre nuestra aplicación en las diferentes secciones de la Wiki, desde la planificación hasta las instrucciones para el despliegue en un servidor.
