@@ -1,1 +1,0 @@
-Somos alumnos grupo de 2º de Desarrollo de Aplicaciones Web del [CIFP Virgen de Gracia](https://cifpvirgendegracia.com/).
