@@ -7,3 +7,5 @@ La aplicación consiste en una bolsa de trabajo que permite a las empresas publi
 Somos la clase de 2º de Desarrollo de Aplicaciones Web del Centro Integrado de Formación Profesional Virgen de Gracia, en Puertollano (Ciudad Real)
 
 Hemos desarrollado esta aplicación como parte de nuestro módulo final de Proyecto de desarrollo de aplicaciones web, en el cual hemos trabajado todos juntos siguiendo una metodología de trabajo ágil llamada Scrum.
+
+# 1.3 Video promocional
